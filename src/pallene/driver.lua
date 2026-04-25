@@ -236,9 +236,9 @@ function driver.compile_type_file(path)
     end
 
     local ast
-    ast, err = driver.compile_internal_d_pln(path, input)
+    ast, errs = driver.compile_internal_d_pln(path, input)
     if not ast then
-        return false, { err }
+        return false, errs
     end
 
     return ast, {}
